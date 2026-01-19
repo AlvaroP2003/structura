@@ -21,15 +21,15 @@ export default function Hero() {
 
 
         {/* Hero Text */}
-        <div className="flex justify-between items-center z-10 w-full mb-5 py-10 border-b-2">
+        <div className="flex justify-between items-center z-10 w-full mb-5 py-10 border-b border-white">
 
           <div className="flex flex-col">
-            <h1 className="text-8xl">Stuctura</h1>
-            <h2 className="text-5xl">Consulting Engineers</h2>
+            <h1 className="text-8xl text-white">Stuctura</h1>
+            <h2 className="text-5xl text-neutral-200">Consulting Engineers</h2>
           </div>
 
           <div className="max-w-[25%] flex-col">
-            <p className="mb-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Integer ac eros eu justo eleifend gravida non at lectus. Donec tempus justo vitae lacus dapibus, et tincidunt eros sagittis.</p>
+            <p className="mb-5 text-neutral-200">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Integer ac eros eu justo eleifend gravida non at lectus. Donec tempus justo vitae lacus dapibus, et tincidunt eros sagittis.</p>
             <div className="flex gap-5">
               <button className="text-neutral-800 border border-white bg-white rounded-full w-[190px] py-2">Start Your Project</button>
               <button className="text-white border border-white rounded-full w-[190px] py-2">View our Work</button>
@@ -52,9 +52,6 @@ export default function Hero() {
             ))}
           </div>
         </div>
-
-
-
     </section>
   );
 }

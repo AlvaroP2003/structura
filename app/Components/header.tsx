@@ -9,7 +9,7 @@ export default function Header() {
   const links = [
     { text: 'Home', href: '/' },
     { text: 'About', href: '/about' },
-    { text: 'Projects', href: '/projects' },
+    { text: 'Projects', href: '/Pages/projects' },
     { text: 'Services', href: '/services' },
     { text: 'Staff', href: '/staff' },
     { text: 'Contact', href: '/contact' },
